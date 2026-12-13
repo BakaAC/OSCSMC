@@ -48,7 +48,7 @@ BakaXL 是由 [TT702](https://afdian.net/a/TT702) 主導開發的 Minecraft 啟�
 
 BakaXL 共有 4 個大版本，其中 1.X 和 2.X 已經進入 EOL 狀態。
 
-BakaXL 官方路線圖顯示，BakaXL 3.0 目前僅進行安全維護。BakaXL 4.0 已有早期預覽版構建，但官方文件仍提示不建議作為主要遊戲啟動器使用。
+BakaXL 官方路線圖顯示，BakaXL 3.0 目前僅進行安全維護。BakaXL 4.0 已發布 4.0.2 版本（2026-12-08），官方文件目前仍將其標註為開發中。
 
 前往[此頁面](./bakaxl)了解更多。
 

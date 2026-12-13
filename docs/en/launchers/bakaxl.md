@@ -1,8 +1,8 @@
 # BakaXL
 
-BakaXL is a Minecraft launcher developed by [TT702](https://afdian.net/a/TT702). BakaXL has 4 major versions; versions 1.X and 2.X are end-of-life. The official roadmap marks BakaXL 3.0 as security-maintenance-only, while BakaXL 4.0 is currently in early preview.
+BakaXL is a Minecraft launcher developed by [TT702](https://afdian.net/a/TT702). BakaXL has 4 major versions; versions 1.X and 2.X are end-of-life. The official roadmap marks BakaXL 3.0 as security-maintenance-only, while BakaXL 4.0 is still under development.
 
-> Last verified: 2026-08-17
+> Last verified: 2026-12-13
 
 # BakaXL 3
 
@@ -32,7 +32,7 @@ No open source license. The official repository states that BakaXL is not fully 
 
 # BakaXL 4
 
-BakaXL 4 is the next generation of BakaXL. The official documentation says it is currently in early preview and should not be used as a primary game launcher.
+BakaXL 4 is the next generation of BakaXL. The official documentation currently marks it as under development, and an official stable 4.0.2 release is now available.
 
 ![BakaXL 4](https://r2.oscsmc.baka.ac.cn/dc137f8a-6084-4d66-b9c4-13b4065603cc.png)
 
@@ -44,13 +44,12 @@ BakaXL 4 is the next generation of BakaXL. The official documentation says it is
 
 ## Downloads
 
-BakaXL 4 early preview: [GitHub Releases](https://github.com/BakaXL-Launcher/BakaXL/releases). The latest verified Bunny Channel build is `4.0.0+bunny-aac68df`, published on 2026-08-14.
+BakaXL 4: [GitHub Releases](https://github.com/BakaXL-Launcher/BakaXL/releases). The latest stable release is `4.0.2`, published on 2026-12-08.
 
 ## Features
 
 - New cross-platform version
-- Early preview channel builds
-- Provides Windows, macOS, and Linux builds
+- Provides stable and preview channel builds
 
 ## Open Source License
 

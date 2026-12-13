@@ -1,8 +1,8 @@
 # BakaXL
 
-BakaXL 是由 [TT702](https://afdian.net/a/TT702) 主导开发的 Minecraft 启动器。BakaXL 共有 4 个大版本，其中 1.X 和 2.X 已经进入 EOL 状态；官方路线图显示，BakaXL 3.0 仅安全维护，BakaXL 4.0 处于早期预览阶段。
+BakaXL 是由 [TT702](https://afdian.net/a/TT702) 主导开发的 Minecraft 启动器。BakaXL 共有 4 个大版本，其中 1.X 和 2.X 已经进入 EOL 状态；官方路线图显示，BakaXL 3.0 仅安全维护，BakaXL 4.0 仍在开发中。
 
-> 信息更新时间：2026-08-17
+> 信息更新时间：2026-12-13
 
 # BakaXL 3
 
@@ -32,7 +32,7 @@ BakaXL 3 是 BakaXL 当前仍可使用的 Windows 版本，官方路线图将其
 
 # BakaXL 4
 
-BakaXL 4 是下一代 BakaXL，官方文档说明目前处于早期预览阶段，不建议作为主要游戏启动器使用。
+BakaXL 4 是下一代 BakaXL，官方文档目前将其标注为开发中；官方已发布 4.0.2 正式版。
 
 ![BakaXL 4](https://r2.oscsmc.baka.ac.cn/dc137f8a-6084-4d66-b9c4-13b4065603cc.png)
 
@@ -44,13 +44,12 @@ BakaXL 4 是下一代 BakaXL，官方文档说明目前处于早期预览阶段�
 
 ## 下载地址
 
-BakaXL 4 早期预览版：[GitHub Releases](https://github.com/BakaXL-Launcher/BakaXL/releases)。最新已核对的 Bunny Channel 构建为 `4.0.0+bunny-aac68df`，发布时间为 2026-08-14。
+BakaXL 4：[GitHub Releases](https://github.com/BakaXL-Launcher/BakaXL/releases)。最新正式版为 `4.0.2`，发布时间为 2026-12-08。
 
 ## 特色功能
 
 - 跨平台新版本
-- 早期预览频道构建
-- 提供 Windows、macOS 和 Linux 构建
+- 提供正式版与预览通道构建
 
 ## 开源协议
 

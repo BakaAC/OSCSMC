@@ -4,7 +4,7 @@ PandoraLauncher (Pandora) is a modern Minecraft launcher written in Rust (based 
 
 ![PandoraLauncher](https://raw.githubusercontent.com/Moulberry/PandoraLauncher/refs/heads/master/screenshots/instance.png)
 
-> Last verified: 2026-08-17
+> Last verified: 2026-12-13
 
 | Feature               | Details                           |
 | --------------------- | --------------------------------- |
@@ -21,7 +21,7 @@ PandoraLauncher (Pandora) is a modern Minecraft launcher written in Rust (based 
 - Supports syncing options, saves, and other files across different instances
 - Manages files using hard links to significantly reduce disk space used by identical mods
 - Securely stores account credentials using the specific system keychain
-- Built-in Modrinth browser, allowing users to search and download mods directly within the launcher
+- Built-in Modrinth and CurseForge content browser, allowing users to search and download mods directly within the launcher
 - Logs are sanitized for security; access tokens and sensitive info are automatically hidden when viewing or uploading logs
 - Provides a customized game output window to monitor real-time game logs
 - Features dedicated logic for modpack management and multi-instance synchronization

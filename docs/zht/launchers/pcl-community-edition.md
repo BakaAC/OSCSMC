@@ -4,7 +4,7 @@ PCL Community Edition (PCL-CE) 是由 [PCL Community](https://github.com/PCL-Com
 
 ![PCL Community Edition](https://www.pclc.cc/img/pcl-ce/Homepage.png)
 
-> 資訊更新時間：2026-08-17
+> 資訊更新時間：2026-12-13
 
 | 特性                | 詳情                                             |
 | ----------------- | ---------------------------------------------- |
@@ -14,7 +14,7 @@ PCL Community Edition (PCL-CE) 是由 [PCL Community](https://github.com/PCL-Com
 
 ## 下載地址
 
-[GitHub Releases](https://github.com/PCL-Community/PCL-CE/releases/latest) / [v2.15.0 x64](https://github.com/PCL-Community/PCL-CE/releases/download/v2.15.0/PCL2_CE_Release_x64.exe) / [v2.15.0 ARM64](https://github.com/PCL-Community/PCL-CE/releases/download/v2.15.0/PCL2_CE_Release_ARM64.exe) / [原始碼倉庫](https://github.com/PCL-Community/PCL-CE)。
+[GitHub Releases](https://github.com/PCL-Community/PCL-CE/releases/latest) / [v2.15.1 x64](https://github.com/PCL-Community/PCL-CE/releases/download/v2.15.1/PCL2_CE_Release_x64.exe) / [v2.15.1 ARM64](https://github.com/PCL-Community/PCL-CE/releases/download/v2.15.1/PCL2_CE_Release_ARM64.exe) / [原始碼倉庫](https://github.com/PCL-Community/PCL-CE)。
 
 官方 Release 說明還提供 [Mirror 醬高速下載源](https://mirrorchyan.com/zh/projects?rid=PCL2-CE&source=pcl2ce-gh-release)，需要 Mirror 醬 CDK。
 
@@ -26,7 +26,7 @@ PCL Community Edition (PCL-CE) 是由 [PCL Community](https://github.com/PCL-Com
 - 資源搜尋與下載頁面
 - 實例管理頁面
 - 提供穩定版與測試版 Release 通道
-- Release 資產附帶 GPG 簽名檔案
+- Release 資產附帶 Sigstore 簽名檔案
 
 ## 開源協議
 
