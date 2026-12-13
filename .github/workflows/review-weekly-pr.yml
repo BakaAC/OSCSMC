@@ -18,7 +18,8 @@ jobs:
     # 只审查每周定时工作流生成的 PR（分支名 update-info-*）
     if: >-
       ${{ github.event.pull_request.head.repo.full_name == github.repository &&
-          github.event.pull_request.user.login == 'github-actions[bot]' &&
+          (github.event.pull_request.user.login == 'github-actions[bot]' ||
+           (vars.WEEKLY_PR_APP_BOT != '' && github.event.pull_request.user.login == vars.WEEKLY_PR_APP_BOT)) &&
           github.event.pull_request.base.ref == github.event.repository.default_branch &&
           startsWith(github.event.pull_request.head.ref, 'update-info-') &&
           !github.event.pull_request.draft }}
