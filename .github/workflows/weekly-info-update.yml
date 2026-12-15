@@ -35,7 +35,7 @@ jobs:
         env:
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
         run: |
-          npx --yes --package opencode-ai@2.5.1 opencode run --model "custom/$LLM_MODEL" \
+          npx --yes --package @opencode/cli@2.5.1 opencode run --model "custom/$LLM_MODEL" \
             '参考 UPDATE_INFO_AGENTS.md 的信息核查、写作及三语同步规则。只编辑已跟踪的三语启动器 Markdown，注明第一方来源。不要提交、推送、创建 PR 或修改工作流；本地修改由后续固定步骤处理。没有更新就不改。'
 
       - name: Export documentation diff
