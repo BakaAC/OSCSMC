@@ -1,10 +1,10 @@
 # ElyPrismLauncher
 
-ElyPrismLauncher (also known as PineconeMC) is a fork of Prism Launcher. Its core feature is the built-in native support for Ely.by accounts while maintaining support for Microsoft accounts (MSA). This launcher aims to provide a seamless and powerful Minecraft launch and management experience for players utilizing the Ely.by skin system and authentication services.
+ElyPrismLauncher (also known as PineconeMC) is a fork of Prism Launcher. Its core feature is the built-in native support for Ely.by accounts while maintaining support for Microsoft accounts (MSA). This launcher aims to provide a seamless and powerful Minecraft launch and management experience for players utilizing the Ely.by skin system and authentication services. According to the official GitHub release notes, PineconeMC has been discontinued and 12.0.0 is the final release.
 
 ![ElyPrismLauncher](https://elyprismlauncher.github.io/assets/png/screenshot.png)
 
-> Last verified: 2026-08-17
+> Last verified: 2026-12-22
 
 | Feature               | Details                           |
 | --------------------- | --------------------------------- |

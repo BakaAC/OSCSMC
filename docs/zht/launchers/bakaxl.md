@@ -2,7 +2,7 @@
 
 BakaXL 是由 [TT702](https://afdian.net/a/TT702) 主導開發的 Minecraft 啟動器。BakaXL 共有 4 個大版本，其中 1.X 和 2.X 已經進入 EOL 狀態；官方路線圖顯示，BakaXL 3.0 僅安全維護，BakaXL 4.0 仍在開發中。
 
-> 資訊更新時間：2026-12-13
+> 資訊更新時間：2026-12-22
 
 # BakaXL 3
 
@@ -32,7 +32,7 @@ BakaXL 3 是 BakaXL 目前仍可使用的 Windows 版本，官方路線圖將其
 
 # BakaXL 4
 
-BakaXL 4 是下一代 BakaXL，官方文件目前將其標註為開發中；官方已發布 4.0.2 正式版。
+BakaXL 4 是下一代 BakaXL，官方文件目前將其標註為開發中；官方已發布 4.0.4 正式版。
 
 ![BakaXL 4](https://r2.oscsmc.baka.ac.cn/dc137f8a-6084-4d66-b9c4-13b4065603cc.png)
 
@@ -44,7 +44,7 @@ BakaXL 4 是下一代 BakaXL，官方文件目前將其標註為開發中；官�
 
 ## 下載地址
 
-BakaXL 4：[GitHub Releases](https://github.com/BakaXL-Launcher/BakaXL/releases)。最新正式版為 `4.0.2`，發布時間為 2026-12-08。
+BakaXL 4：[GitHub Releases](https://github.com/BakaXL-Launcher/BakaXL/releases)。最新正式版為 `4.0.4`，發布時間為 2026-12-19。
 
 ## 特色功能
 

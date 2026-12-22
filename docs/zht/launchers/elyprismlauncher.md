@@ -1,10 +1,10 @@
 # ElyPrismLauncher
 
-ElyPrismLauncher（又稱 PineconeMC）是 Prism Launcher 的一個分支版本，其核心特性是整合了對 Ely.by 帳戶的原生支援，同時保留了對微軟帳戶（MSA）的支援。該啟動器旨在為使用 Ely.by 皮膚系統和認證服務的玩家提供無縫且強大的 Minecraft 啟動與管理體驗。
+ElyPrismLauncher（又稱 PineconeMC）是 Prism Launcher 的一個分支版本，其核心特性是整合了對 Ely.by 帳戶的原生支援，同時保留了對微軟帳戶（MSA）的支援。該啟動器旨在為使用 Ely.by 皮膚系統和認證服務的玩家提供無縫且強大的 Minecraft 啟動與管理體驗。根據官方 GitHub Release 說明，PineconeMC 已停止維護，12.0.0 為最後一個版本。
 
 ![ElyPrismLauncher](https://elyprismlauncher.github.io/assets/png/screenshot.png)
 
-> 資訊更新時間：2026-08-17
+> 資訊更新時間：2026-12-22
 
 | 特性       | 詳情                                |
 | -------- | --------------------------------- |
