@@ -1,0 +1,82 @@
+name: Clean merged weekly update branch
+
+on:
+  pull_request_target:
+    types: [closed]
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: Merged weekly update PR number
+        required: true
+        type: number
+  # One-time migration of PR #15 when this workflow is installed.
+  push:
+    branches: [main]
+    paths: [.github/workflows/cleanup-weekly-branch.yml]
+
+permissions:
+  contents: write
+  pull-requests: read
+
+jobs:
+  cleanup:
+    if: >-
+      ${{ ((github.event_name == 'workflow_dispatch' || github.event_name == 'push') &&
+           github.ref_name == github.event.repository.default_branch) ||
+          (github.event.pull_request.merged &&
+           github.event.pull_request.base.ref == github.event.repository.default_branch &&
+           github.event.pull_request.head.repo.full_name == github.repository &&
+           vars.WEEKLY_PR_APP_BOT != '' &&
+           github.event.pull_request.user.login == vars.WEEKLY_PR_APP_BOT &&
+           startsWith(github.event.pull_request.head.ref, 'update-info-')) }}
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number || 15 }}
+      BASE: ${{ github.event.repository.default_branch }}
+      BOT: ${{ vars.WEEKLY_PR_APP_BOT }}
+    steps:
+      # No checkout or execution of PR content. All identifiers come from the API.
+      - name: Delete only the unchanged, merged weekly branch
+        run: |
+          set -euo pipefail
+          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ ]]
+          repo="repos/$GITHUB_REPOSITORY"
+          pr=$(gh api "$repo/pulls/$PR_NUMBER")
+          if ! jq -e --arg repo "$GITHUB_REPOSITORY" --arg base "$BASE" --arg bot "$BOT" '
+            .merged and .state == "closed" and .base.ref == $base and
+            .head.repo.full_name == $repo and $bot != "" and .user.login == $bot and
+            (.head.ref | test("^update-info-[0-9]+-[0-9]+$"))
+          ' <<< "$pr" >/dev/null; then
+            echo "Not a merged weekly update; leaving branches untouched."
+            exit 0
+          fi
+          branch=$(jq -r .head.ref <<< "$pr")
+          head=$(jq -r .head.sha <<< "$pr")
+          [[ "$head" =~ ^[0-9a-f]{40}$ && "$branch" != "$BASE" ]]
+          gh api "$repo/compare/$head...$BASE" --jq '.behind_by' | grep -qx 0
+          owner="${GITHUB_REPOSITORY%%/*}"
+          for filter in "head=$owner:$branch" "base=$branch"; do
+            count=$(gh api --method GET "$repo/pulls" -f state=open -f "$filter" --jq length)
+            if [[ "$count" != 0 ]]; then
+              echo "Branch is used by an open PR; leaving it untouched."
+              exit 0
+            fi
+          done
+          gh auth setup-git
+          git init -q "$RUNNER_TEMP/cleanup"
+          cd "$RUNNER_TEMP/cleanup"
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          ref="refs/heads/$branch"
+          current=$(git ls-remote "$url" "$ref" | cut -f1)
+          if [[ -z "$current" ]]; then
+            echo "Branch already absent."
+            exit 0
+          fi
+          if [[ "$current" != "$head" ]]; then
+            echo "Branch has moved since merge; leaving it untouched."
+            exit 0
+          fi
+          # Compare-and-delete: a concurrent push cannot be silently discarded.
+          git push --force-with-lease="$ref:$head" "$url" ":$ref"
+          test -z "$(git ls-remote "$url" "$ref")"
