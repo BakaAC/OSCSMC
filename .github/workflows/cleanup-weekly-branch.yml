@@ -9,10 +9,6 @@ on:
         description: Merged weekly update PR number
         required: true
         type: number
-  # One-time migration of PR #15 when this workflow is installed.
-  push:
-    branches: [main]
-    paths: [.github/workflows/cleanup-weekly-branch.yml]
 
 permissions:
   contents: write
@@ -21,7 +17,7 @@ permissions:
 jobs:
   cleanup:
     if: >-
-      ${{ ((github.event_name == 'workflow_dispatch' || github.event_name == 'push') &&
+      ${{ (github.event_name == 'workflow_dispatch' &&
            github.ref_name == github.event.repository.default_branch) ||
           (github.event.pull_request.merged &&
            github.event.pull_request.base.ref == github.event.repository.default_branch &&
@@ -32,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
-      PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number || 15 }}
+      PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number }}
       BASE: ${{ github.event.repository.default_branch }}
       BOT: ${{ vars.WEEKLY_PR_APP_BOT }}
     steps:
