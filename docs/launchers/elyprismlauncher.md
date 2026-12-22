@@ -24,7 +24,6 @@ ElyPrismLauncher（又称 PineconeMC）是 Prism Launcher 的一个分支版本�
 - 允许在启动器内直接检索并安装 Modrinth、CurseForge 与 FTB 的模组包和单个模组
 - 提供详细的 Java 运行时配置环境并精确分配启动参数
 - 内置截图查看器，支持对游戏截图进行批量管理与快速上传分享
-- 随上游版本保持高度活跃的同步与功能更新
 
 ## 开源协议
 

@@ -24,7 +24,6 @@ ElyPrismLauncher (also known as PineconeMC) is a fork of Prism Launcher. Its cor
 - Allows direct searching and installation of modpacks and single mods from Modrinth, CurseForge, and FTB
 - Provides detailed Java runtime environment configuration and precise allocation of launch arguments
 - Built-in screenshot viewer supporting batch management and quick upload for sharing
-- Highly active synchronization and feature updates with its upstream version
 
 ## Open Source License
 
