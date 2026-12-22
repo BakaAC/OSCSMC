@@ -2,7 +2,7 @@
 
 BakaXL is a Minecraft launcher developed by [TT702](https://afdian.net/a/TT702). BakaXL has 4 major versions; versions 1.X and 2.X are end-of-life. The official roadmap marks BakaXL 3.0 as security-maintenance-only, while BakaXL 4.0 is still under development.
 
-> Last verified: 2026-12-13
+> Last verified: 2026-12-22
 
 # BakaXL 3
 
@@ -32,7 +32,7 @@ No open source license. The official repository states that BakaXL is not fully 
 
 # BakaXL 4
 
-BakaXL 4 is the next generation of BakaXL. The official documentation currently marks it as under development, and an official stable 4.0.2 release is now available.
+BakaXL 4 is the next generation of BakaXL. The official documentation currently marks it as under development, and an official stable 4.0.4 release is now available.
 
 ![BakaXL 4](https://r2.oscsmc.baka.ac.cn/dc137f8a-6084-4d66-b9c4-13b4065603cc.png)
 
@@ -44,7 +44,7 @@ BakaXL 4 is the next generation of BakaXL. The official documentation currently 
 
 ## Downloads
 
-BakaXL 4: [GitHub Releases](https://github.com/BakaXL-Launcher/BakaXL/releases). The latest stable release is `4.0.2`, published on 2026-12-08.
+BakaXL 4: [GitHub Releases](https://github.com/BakaXL-Launcher/BakaXL/releases). The latest stable release is `4.0.4`, published on 2026-12-19.
 
 ## Features
 

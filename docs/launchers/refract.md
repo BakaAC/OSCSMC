@@ -4,7 +4,7 @@ Refract 是由 [RefractMC](https://github.com/RefractMC) 维护的现代开源 M
 
 ![Refract](https://refractmc.net/images/screenshots/library.png)
 
-> 信息更新时间：2026-12-13
+> 信息更新时间：2026-12-22
 
 | 特性 | 详情 |
 | --- | --- |
@@ -14,7 +14,7 @@ Refract 是由 [RefractMC](https://github.com/RefractMC) 维护的现代开源 M
 
 ## 下载地址
 
-[官网下载页](https://refractmc.net/download/) / [GitHub Releases](https://github.com/RefractMC/Refract_MC/releases/latest) / [v1.5.1 Windows x64](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.1/Refract-Windows-x64.exe) / [v1.5.1 macOS ARM64](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.1/Refract-macOS-arm64.dmg) / [v1.5.1 macOS x64](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.1/Refract-macOS-x64.dmg) / [v1.5.1 Linux x86_64 AppImage](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.1/Refract-Linux-x86_64.AppImage) / [v1.5.1 Linux amd64 deb](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.1/Refract-Linux-amd64.deb) / [v1.5.1 Linux x86_64 rpm](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.1/Refract-Linux-x86_64.rpm) / [源代码仓库](https://github.com/RefractMC/Refract_MC)。
+[官网下载页](https://refractmc.net/download/) / [GitHub Releases](https://github.com/RefractMC/Refract_MC/releases/latest) / [v1.5.2 Windows x64](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.2/Refract-Windows-x64.exe) / [v1.5.2 macOS ARM64](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.2/Refract-macOS-arm64.dmg) / [v1.5.2 macOS x64](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.2/Refract-macOS-x64.dmg) / [v1.5.2 Linux x86_64 AppImage](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.2/Refract-Linux-x86_64.AppImage) / [v1.5.2 Linux amd64 deb](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.2/Refract-Linux-amd64.deb) / [v1.5.2 Linux x86_64 rpm](https://github.com/RefractMC/Refract_MC/releases/download/v1.5.2/Refract-Linux-x86_64.rpm) / [源代码仓库](https://github.com/RefractMC/Refract_MC)。
 
 ## 特色功能
 

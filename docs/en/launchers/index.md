@@ -48,7 +48,7 @@ BakaXL is a Minecraft launcher developed by [TT702](https://afdian.net/a/TT702).
 
 BakaXL has 4 major versions, with versions 1.X and 2.X already in EOL status.
 
-The official BakaXL roadmap says BakaXL 3.0 is currently in security-maintenance-only status. BakaXL 4.0 has released version 4.0.2 (2026-12-08), and the official documentation still marks it as under development.
+The official BakaXL roadmap says BakaXL 3.0 is currently in security-maintenance-only status. BakaXL 4.0 has released version 4.0.4 (2026-12-19), and the official documentation still marks it as under development.
 
 Go to [this page](./bakaxl) to learn more.
 
@@ -128,7 +128,7 @@ Go to [this page](./pandoralauncher) to learn more.
 
 ## ElyPrismLauncher
 
-ElyPrismLauncher (also known as PineconeMC) is a fork of Prism Launcher that features native Ely.by account integration and built-in screenshot management. This software is released under the [GPL-3.0-only](https://github.com/ElyPrismLauncher/Launcher/blob/develop/LICENSE) license.
+ElyPrismLauncher (also known as PineconeMC) is a fork of Prism Launcher that features native Ely.by account integration and built-in screenshot management. This software is released under the [GPL-3.0-only](https://github.com/ElyPrismLauncher/Launcher/blob/develop/LICENSE) license, but it is no longer maintained; 12.0.0 is the final release.
 
 Go to [this page](./elyprismlauncher) to learn more.
 

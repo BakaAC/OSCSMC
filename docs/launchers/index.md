@@ -48,7 +48,7 @@ BakaXL 是由 [TT702](https://afdian.net/a/TT702) 主导开发的 Minecraft 启�
 
 BakaXL 共有 4 个大版本，其中 1.X 和 2.X 已经进入 EOL 状态。
 
-BakaXL 官方路线图显示，BakaXL 3.0 当前仅进行安全维护。BakaXL 4.0 已发布 4.0.2 版本（2026-12-08），官方文档目前仍将其标注为开发中。
+BakaXL 官方路线图显示，BakaXL 3.0 当前仅进行安全维护。BakaXL 4.0 已发布 4.0.4 版本（2026-12-19），官方文档目前仍将其标注为开发中。
 
 前往[此页面](./bakaxl)了解更多。
 
@@ -128,7 +128,7 @@ PandoraLauncher 是一款基于 Rust 编写的现代化 Minecraft 启动器，�
 
 ## ElyPrismLauncher
 
-ElyPrismLauncher（又称 PineconeMC）是 Prism Launcher 的一个分支版本，自带原生的 Ely.by 账户集成与截图管理等特色功能。该软件在 [GPL-3.0-only](https://github.com/ElyPrismLauncher/Launcher/blob/develop/LICENSE) 协议下发布。
+ElyPrismLauncher（又称 PineconeMC）是 Prism Launcher 的一个分支版本，自带原生的 Ely.by 账户集成与截图管理等特色功能。该软件在 [GPL-3.0-only](https://github.com/ElyPrismLauncher/Launcher/blob/develop/LICENSE) 协议下发布，但目前已经停止维护，12.0.0 为最后一个版本。
 
 前往[此页面](./elyprismlauncher)了解更多。
 
